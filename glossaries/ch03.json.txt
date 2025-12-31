@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "chapter": "Bhagavad Gita Chapter 3",
+    "title": "Karma Yoga",
+    "commentary": "Swami Chinmayananda",
+    "verses": "3.1–3.43"
+  },
+  "Karma Yoga": "The path of selfless action performed without attachment to results, offered to the Lord, which purifies the mind and prepares it for knowledge.",
+  "Karma": "Action performed by an individual, whether physical, verbal, or mental, which produces results that bind when done with ego and desire.",
+  "Akarma": "Inaction in action; the understanding that the Self is actionless even while the body and mind are engaged in activity.",
+  "Vikarma": "Wrong or prohibited action done against scriptural injunctions, leading to negative consequences and inner bondage.",
+  "Niṣkāma Karma": "Action performed without selfish desire for personal gain, motivated by duty and dedication rather than reward.",
+  "Kartṛtva": "The sense of doership, the egoistic feeling that 'I am the doer', which causes bondage when actions are claimed by the ego.",
+  "Phala": "The result or fruit of action, which should not be the motivating factor for action according to Karma Yoga.",
+  "Yajña": "Sacrificial action done in a spirit of offering for the welfare of the whole, symbolizing selfless cooperation with the cosmic order.",
+  "Loka-saṅgraha": "The maintenance of social harmony and world order; acting responsibly so that society functions smoothly.",
+  "Svadharma": "One’s own duty determined by one’s nature and role in society; performing it sincerely is better than imitating another’s duty.",
+  "Paradharma": "The duty of another; even if well performed, it is inferior to one’s own duty and may lead to inner conflict.",
+  "Guṇa": "The three qualities—Sattva, Rajas, and Tamas—that constitute Prakṛti and drive all actions in the world.",
+  "Prakṛti": "Primordial nature, consisting of the three guṇas, from which the body, mind, and intellect function.",
+  "Rāga": "Attachment born of desire for sense pleasures, which binds the individual to action and its results.",
+  "Dveṣa": "Aversion or hatred arising from frustrated desire, which disturbs inner equilibrium.",
+  "Saṅga": "Attachment or clinging to objects, people, or results, which strengthens ego and bondage.",
+  "Ātman": "The true Self, pure consciousness, actionless and unattached, mistakenly identified with the body and mind.",
+  "Indriyāṇi": "The sense organs through which perception and action occur, driven by desires when uncontrolled.",
+  "Buddhi": "The intellect, capable of discrimination, which must guide actions when purified by Karma Yoga.",
+  "Avidyā": "Ignorance of the true nature of the Self, causing identification with the body-mind and resultant bondage.",
+  "Jñāna": "Knowledge of the Self, which destroys ignorance and frees one from the binding effects of action.",
+  "Kāma": "Desire born of Rajas, described as the great enemy of spiritual growth that compels selfish action.",
+  "Krodha": "Anger that arises when desire is obstructed, further clouding discrimination.",
+  "Yuktaḥ": "One who is disciplined and integrated, performing action with right understanding and inner balance."
+}

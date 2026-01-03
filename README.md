@@ -1,3 +1,3 @@
-# Bhagavad Gita Match the Following
+# Fill in the blank quiz based on Bhagwad Gita
 
-Interactive Sanskrit–English matching game built with Streamlit.
+Built with Streamlit.
